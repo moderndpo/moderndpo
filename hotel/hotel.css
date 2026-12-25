@@ -1,0 +1,10 @@
+.hotel .project strong{display:inline-block;text-wrap:balance}
+.hotel .intro{margin-bottom:14px}
+.goal{max-width:39ch;margin:0 0 25px;font-weight:600}
+.hint{margin-bottom:23px}
+.hotel summary{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1.5px solid;border-radius:7px;background:var(--blue);text-decoration:none}
+.hotel summary::-webkit-details-marker{display:none}
+.hotel summary:before{content:"";flex:none;width:13px;height:13px;border:2px solid;border-radius:50%;background:var(--paper)}
+.hotel summary:hover,.hotel details[open] summary{background:#ffdf72}
+.hotel details[open] summary:before{box-shadow:inset 0 0 0 3px var(--paper);background:var(--ink)}
+.hotel details p{padding:0 8px}
